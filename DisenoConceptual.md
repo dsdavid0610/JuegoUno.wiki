@@ -1,3 +1,4 @@
-<img width="6180" height="4376" alt="62260bdb-dd36-4eda-b81f-3c9235621a72" src="https://github.com/user-attachments/assets/f2e8eb3d-1e6d-4a49-b943-878fe28a90b9" />
+
+<img width="3685" height="1875" alt="image" src="https://github.com/user-attachments/assets/f2952d41-b891-4ff6-89bb-12e16c4b8f4b" />
 
 [PROGRAMACION JUEGOUNO.pdf](https://github.com/user-attachments/files/34020102/PROGRAMACION.JUEGOUNO.pdf)
