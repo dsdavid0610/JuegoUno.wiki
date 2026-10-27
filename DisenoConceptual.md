@@ -1,18 +1,17 @@
 
-## Programación del juego UNO
-
 <p>
-  <a href="https://github.com/user-attachments/assets/01148348-e46f-4833-93aa-188fe5b4af5f">
-        Ver diagrama en tamaño original
+  <a href="https://github.com/user-attachments/assets/f2952d41-b891-4ff6-89bb-12e16c4b8f4b">
+    Abrir diagrama en tamaño original
   </a>
 </p>
 
-<a href="https://github.com/user-attachments/assets/01148348-e46f-4833-93aa-188fe5b4af5f">
+<a href="https://github.com/user-attachments/assets/f2952d41-b891-4ff6-89bb-12e16c4b8f4b">
   <img
-    src="https://github.com/user-attachments/assets/01148348-e46f-4833-93aa-188fe5b4af5f"
-    alt="Programación del juego UNO"
+    src="https://github.com/user-attachments/assets/f2952d41-b891-4ff6-89bb-12e16c4b8f4b"
+    alt="Diagrama conceptual del juego UNO"
     width="100%"
   />
 </a>
+
 
 
