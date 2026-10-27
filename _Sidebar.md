@@ -6,6 +6,6 @@
 
 [Historia del proyecto](Historiadelproyecto)
 
-[¿Como se juega?](¿Comosejuega?)
+[Como se juega](Comosejuega)
 
 [Principios SOLID Usados](PrincipiosSOLIDUsados)
