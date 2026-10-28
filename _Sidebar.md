@@ -9,3 +9,5 @@
 [Como se juega](Comosejuega)
 
 [Principios SOLID Usados](PrincipiosSOLIDUsados)
+
+[Pruebas](Pruebas)
