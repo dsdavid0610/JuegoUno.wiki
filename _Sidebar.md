@@ -2,6 +2,8 @@
 
 [Diseño Conceptual](DisenoConceptual)
 
+[Diseño Conceptual (MarkDown)](DisenoConceptual(MarkDown))
+
 [Historia](Historia)
 
 [Historia del proyecto](Historiadelproyecto)
