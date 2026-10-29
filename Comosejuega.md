@@ -20,6 +20,6 @@ El objetivo de cada ronda es quedarse sin cartas antes que los demás. Quien lo 
 | Salta | El siguiente jugador pierde su turno | 20 |
 | Reversa | Cambia el sentido del juego | 20 |
 | +2 | El siguiente roba 2 cartas, salvo que responda con otro +2 o +4 | 20 |
-| +4 | Cambias el color y las penalizaciones se aculuman; solo se puede jugar si no tienes cartas del color activo | 20 |
+| +4 | Cambias el color y las penalizaciones se acumulan; solo se puede jugar si no tienes cartas del color activo | 20 |
 | Cambio de color | Eliges el color que sigue | 50 |
 | Números del 0 al 9 | Sin efecto | Sin valor |
