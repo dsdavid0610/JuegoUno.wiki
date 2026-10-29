@@ -12,6 +12,6 @@
 
 [Principios SOLID Usados](PrincipiosSOLIDUsados)
 
-[Pruebas](Pruebas)
+[Pruebas - Tests](PruebasTests)
 
 [Prototipos Gráficos](PrototiposGráficos)
