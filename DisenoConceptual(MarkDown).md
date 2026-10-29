@@ -1,5 +1,4 @@
-
-# Diagrama de clases — Juego UNO
+# Diagrama de clases (MarkDown) — Juego UNO
 
 ```mermaid
 classDiagram
@@ -13,8 +12,12 @@ namespace vista {
     class MenuPanel
     class TableroPanel
     class DibujoCartas
-    class InicioMenuPanel
-    class AccionesTableroPanel
+    class InicioMenuPanel {
+        <<interface>>
+    }
+    class AccionesTableroPanel {
+        <<interface>>
+    }
 }
 
 namespace modelo {
@@ -43,12 +46,18 @@ namespace dao {
     }
     class PartidaDAOArchivo
     class PartidaDAOMemoria
-    class DAO
+    class DAO {
+        <<interface>>
+    }
 }
 
 namespace dto {
-    class EstadisticasDTO
-    class PartidaDTO
+    class EstadisticasDTO {
+        <<interface>>
+    }
+    class PartidaDTO {
+        <<interface>>
+    }
 }
 
 VentanaUno --> MenuPanel
