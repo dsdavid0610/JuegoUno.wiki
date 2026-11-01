@@ -3,7 +3,7 @@ El objetivo de cada ronda es quedarse sin cartas antes que los demás. Quien lo 
 
 ### Preparación
 1. Abre el juego, escribe tu nombre y elige con cuántos robots quieres jugar (de 1 a 3) con los botones − y +. Por defecto son 3: Robot 1, Robot 2 y Robot 3.
-2. Pulsa ¡JUGAR!. Cada jugador recibe 7 cartas y se voltea una carta inicial en la mesa, que siempre es una carta numérica (nunca será una carta especial).
+2. Pulsa ¡JUGAR!. Cada jugador recibe 7 cartas y se voltea una carta inicial en la mesa, que siempre es una carta numérica.
 3. Mira la carta de la mesa y el color activo (el anillo de color que rodea la carta).
 4. Haz clic en una carta de tu mano que tenga el mismo color, número o símbolo que la carta de la mesa; las cartas que puedes jugar aparecen levantadas. El cambio de color se puede jugar siempre, y el +4 solo si no tienes cartas del color activo (o para responder a una penalización). Si eliges una carta que no sirve, aparece un mensaje de error y no pierdes el turno.
 5. Si no tienes una carta jugable, haz clic en el mazo (ROBAR): tomas una carta del mazo y se pasa el turno al siguiente jugador. Si el mazo se acaba, la pila de cartas jugadas se baraja y vuelve a ser el mazo.
