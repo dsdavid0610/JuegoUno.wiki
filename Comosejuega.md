@@ -2,7 +2,7 @@
 El objetivo de cada ronda es quedarse sin cartas antes que los demás. Quien lo logra suma los puntos de las cartas que les quedaron a sus rivales, y la partida la gana quien llegue primero a 250 puntos.
 
 ### Preparación
-1. Abre el juego y escribe tu nombre. Los tres robots (Robot 1, Robot 2 y Robot 3) se crean automáticamente
+1. Abre el juego, escribe tu nombre y elige con cuántos robots quieres jugar (de 1 a 3) con los botones de − y de +. Por defecto son 3 Robots: Robot 1, Robot 2 y Robot 3.
 2. Pulsa Iniciar Juego. Cada jugador recibe 7 cartas y se voltea una carta inicial en la mesa la cual nunca será +2, +4 ni cambio de color
 3. Mira la carta de la mesa y el color activo
 4. Pulsa una carta de tu mano que tenga el mismo color, número o símbolo que la carta de la mesa, los comodines que se tenga en la mano se pueden juegar y usar siempre 
