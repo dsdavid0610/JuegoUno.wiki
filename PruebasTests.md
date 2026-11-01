@@ -1,3 +1,3 @@
 ### Pruebas - Tests
 
-Establecimos 25 pruebas - tests funcionales para comprobar y verificar el funcionamiento del Juego Uno.
+Establecimos 15 pruebas - tests funcionales para comprobar y verificar el funcionamiento del Juego Uno.
