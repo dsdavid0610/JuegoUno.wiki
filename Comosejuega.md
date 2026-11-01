@@ -8,7 +8,7 @@ El objetivo de cada ronda es quedarse sin cartas antes que los demás. Quien lo 
 4. Haz clic en una carta de tu mano que tenga el mismo color, número o símbolo que la carta de la mesa; las cartas que puedes jugar aparecen levantadas. El cambio de color se puede jugar siempre, y el +4 solo si no tienes cartas del color activo (o para responder a una penalización). Si eliges una carta que no sirve, aparece un mensaje de error y no pierdes el turno.
 5. Si no tienes una carta jugable, haz clic en el mazo (ROBAR): tomas una carta del mazo y se pasa el turno al siguiente jugador. Si el mazo se acaba, la pila de cartas jugadas se baraja y vuelve a ser el mazo.
 6. Si juegas un comodín (cambio de color o +4), eliges el nuevo color a jugar.
-7. Los robots juegan solos, uno tras otro, con una breve pausa de aproximadamente 2.5 segundos.
+7. Los robots juegan solos, uno tras otro, con una breve pausa de aproximadamente 2 segundos.
 8. Cuando te quede una sola carta, pulsa el botón rojo ¡UNO! antes de que juegue el siguiente jugador. Si lo olvidas, robas 2 cartas de penalización. Los robots dicen UNO automáticamente.
 9. Si alguien te lanza un +2 o un +4 y tienes otro +2 o +4, puedes jugarlo para pasar la penalización acumulada al siguiente. Si no, haces clic en el mazo y robas todas las cartas acumuladas.
 10. La ronda termina cuando alguien juega su última carta. Esa persona suma los puntos de las manos de los demás.
