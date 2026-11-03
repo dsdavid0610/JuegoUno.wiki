@@ -12,7 +12,7 @@ Componentes técnicos:
 * DTO
 * DAO
 * Archivos
-* Desarrollador por: David Santiago Granja Espinosa Y Juan Enrique Galeano Vargas
+* Desarrollado por: David Santiago Granja Espinosa Y Juan Enrique Galeano Vargas
 
 Asesorado por: Vinni
 
