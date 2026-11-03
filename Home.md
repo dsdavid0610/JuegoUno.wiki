@@ -1,6 +1,6 @@
 ### Proyecto Juego Uno
 
-Proyecto desarrollado en Java que implementa un versión del juego de cartas UNO, permitiendo registrar jugadores (mínimo 2 y máximo 10), repartir cartas, administrar el mazo de cartas y controlar los turnos durante la partida. El sistema permite jugar una partida de Uno entre varios jugadores, aplicando las reglas principales del juego, como la validación de cartas por color y/o número, el uso de cartas especiales como Salta, Reversa, Cambio de color, +2 y +4, además del manejo de acumulación de cartas cuando corresponde. El juego cuenta con una interfaz gráfica desde la cual se pueden registrar los jugadores, visualizar las cartas, observar la carta actual y realizar las diferentes acciones durante la partida.
+Proyecto desarrollado en Java que implementa un versión del juego de cartas UNO, permitiendo registrar 1 jugadores (mínimo 2 y máximo 10), repartir cartas, administrar el mazo de cartas y controlar los turnos durante la partida. El sistema permite jugar una partida de Uno entre varios jugadores, aplicando las reglas principales del juego, como la validación de cartas por color y/o número, el uso de cartas especiales como Salta, Reversa, Cambio de color, +2 y +4, además del manejo de acumulación de cartas cuando corresponde. El juego cuenta con una interfaz gráfica desde la cual se pueden registrar los jugadores, visualizar las cartas, observar la carta actual y realizar las diferentes acciones durante la partida.
 
 Componentes técnicos:
 
