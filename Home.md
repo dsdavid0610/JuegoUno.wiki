@@ -11,7 +11,7 @@ Componentes técnicos:
 * Aplicación de principios SOLID
 * DTO
 * DAO
-* Archivos y bases de datos
+* Archivos
 * Desarrollador por: David Santiago Granja Espinosa Y Juan Enrique Galeano Vargas
 
 Asesorado por: Vinni
