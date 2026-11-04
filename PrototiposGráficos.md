@@ -4,7 +4,7 @@ Prototipos gráficos hecho en figma divididos en 3 partes.
 02 Mesa de juego,
 03 Fin de la partida,
 
-enlace de las visuales de figma: 
+link de las visuales de figma: 
 
 https://www.figma.com/design/CsKBy3KF2NDt6fBRlUU5y7/Sin-t%C3%ADtulo?node-id=2-647&t=Y0qmB8yfK5hHSfYu-1 
 
