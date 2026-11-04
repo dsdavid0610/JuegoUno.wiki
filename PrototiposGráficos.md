@@ -1,3 +1,6 @@
+##Prototipos gráficos hecho en figma, enlace de figma: https://www.figma.com/design/CsKBy3KF2NDt6fBRlUU5y7/Sin-t%C3%ADtulo?node-id=2-647&t=Y0qmB8yfK5hHSfYu-1 
+
+
 <p>
   <a href="https://github.com/user-attachments/assets/25032cd9-5d30-4291-b994-93bdf17c00d1">
     Abrir imagen en tamaño original
