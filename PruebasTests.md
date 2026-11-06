@@ -10,9 +10,9 @@ Establecimos 14 pruebas - tests funcionales para comprobar y verificar el funcio
 
 <img width="1917" height="1137" alt="Captura de pantalla 2026-11-06 113735" src="https://github.com/user-attachments/assets/a79ccda0-c195-41b8-bd0c-5043e61eb518" />
 
-3. PartidaDaOMemoriaTest:
+3. PartidaDAOMemoriaTest:
 
-<img width="1917" height="1140" alt="Captura de pantalla 2026-11-06 113840" src="https://github.com/user-attachments/assets/03961d55-63e0-4021-8c57-a5dbb1c77146" />
+<img width="1917" height="1136" alt="Captura de pantalla 2026-11-06 115832" src="https://github.com/user-attachments/assets/34eb8c4f-24e1-4763-9af7-4ec21178ac6f" />
 
 4. DTOTest: 
 
@@ -20,7 +20,7 @@ Establecimos 14 pruebas - tests funcionales para comprobar y verificar el funcio
 
 5. CartaTest:
 
-<img width="1917" height="1126" alt="Captura de pantalla 2026-11-06 114021" src="https://github.com/user-attachments/assets/83585002-c6ac-47fa-8b37-b3f74a74d83b" />
+<img width="1917" height="1135" alt="Captura de pantalla 2026-11-06 115924" src="https://github.com/user-attachments/assets/0c5cc3c9-07e8-42b7-943e-7cc7943faae8" />
 
 6. JuegoUnoTest:
 
@@ -32,11 +32,11 @@ Establecimos 14 pruebas - tests funcionales para comprobar y verificar el funcio
 
 8. MazoTest:
 
-<img width="1917" height="1137" alt="Captura de pantalla 2026-11-06 115256" src="https://github.com/user-attachments/assets/47a43598-1086-4642-8556-e70949bca205" />
+<img width="1917" height="1136" alt="Captura de pantalla 2026-11-06 115954" src="https://github.com/user-attachments/assets/f911b940-a09b-4f33-b5fa-1c4f3d032c40" />
 
 9. RobotEstandarTest:
 
-<img width="1917" height="1136" alt="Captura de pantalla 2026-11-06 115332" src="https://github.com/user-attachments/assets/cb5fa998-1dfe-44f3-81d5-f51574f82842" />
+<img width="1917" height="1137" alt="Captura de pantalla 2026-11-06 120025" src="https://github.com/user-attachments/assets/6cb0afd5-60cc-4caf-933e-3925af3e3476" />
 
 10. SimulacionPartidaTest:
 
@@ -44,7 +44,7 @@ Establecimos 14 pruebas - tests funcionales para comprobar y verificar el funcio
 
 11. ServicioHistorialTest:
 
-<img width="1917" height="1136" alt="Captura de pantalla 2026-11-06 115519" src="https://github.com/user-attachments/assets/5f4b3b33-9460-4a50-adf7-d69da0861fc3" />
+<img width="1917" height="1140" alt="Captura de pantalla 2026-11-06 120117" src="https://github.com/user-attachments/assets/c8164ae9-70ab-442b-87ca-78508e89fa9a" />
 
 12. DibujoCartasTest:
 
