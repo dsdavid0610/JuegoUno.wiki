@@ -2,7 +2,7 @@
 
 Establecimos 14 pruebas - tests funcionales para comprobar y verificar el funcionamiento del Juego Uno.
 
-## 1. VentanaUnoTest
+# 1. VentanaUnoTest
 
 <p><a href="https://github.com/user-attachments/assets/365db4c4-0149-4e09-ae19-80e58f8356f1">Abrir imagen en tamaño original</a></p>
 
